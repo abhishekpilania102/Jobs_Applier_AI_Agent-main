@@ -1,0 +1,56 @@
+personal_information:
+  name: Abhishek
+  surname: Pilania
+  date_of_birth: "1994-05-10"
+  country: India
+  city: Pune
+  address: Pune, Maharashtra, India
+  phone_prefix: "+91"
+  phone: "7709688338"
+  email: abhishekpilania102@gmail.com
+  linkedin: https://www.linkedin.com/in/abhishek-pilania/
+
+education:
+  - degree: Bachelor of Computer Science
+    university: Pune University
+    year: 2016
+
+skills:
+  - SQL (SQL Server, AWS)
+  - Tableau Desktop
+  - Tableau Server
+  - Databricks
+  - Python
+  - Data Management
+  - Data Quality Assessment
+  - Data Visualization
+  - Pattern and Trend Identification
+
+achievements:
+  - name: Employee of the Quarter (2x)
+    description: Recognized for consistently high performance and impact on product analytics at Angel One.
+  - name: Employee of the Month (2x)
+    description: Acknowledged for driving key improvements in user experience and internal operations at Angel One.
+
+experience:
+  - company: Angel One
+    role: Lead Analyst – Assistant Manager
+    location: Pune
+    duration: Jul 2021 – Present
+    responsibilities:
+      - Unified customer data via CDP, enabling org-wide initiatives.
+      - Led platform migration analysis, resulting in ₹45 CR revenue increase.
+      - Reduced order rejection rates through deep-dive issue analysis.
+      - Decreased churn by 20% via targeted product initiatives.
+      - Analyzed multi-broker trading patterns for product enhancements.
+      - Built dashboards for user behavior and strategic decision-making.
+
+  - company: NestAway Technologies Pvt. Ltd.
+    role: Business Analyst
+    location: Bangalore
+    duration: Feb 2018 – Jun 2021
+    responsibilities:
+      - Delivered insights to reduce cost and improve user experience.
+      - Streamlined KPI reporting for investors.
+      - Built dashboards and training to optimize franchise performance.
+      - Designed incentives linked to business KPIs.
